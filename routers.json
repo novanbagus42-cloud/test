@@ -1,0 +1,101 @@
+[
+    {
+        "name": "bkt",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1501,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687a1a1b542b5"
+    },
+    {
+        "name": "tengaran",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1504,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687a1a976fba0"
+    },
+    {
+        "name": "elor",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1503,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687a1ab54ae1d"
+    },
+    {
+        "name": "dero",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1505,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687a1ad53301c"
+    },
+    {
+        "name": "joso",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1506,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687b187ee4334"
+    },
+    {
+        "name": "pulorejo",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1507,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687b18a73e483"
+    },
+    {
+        "name": "bedalawak",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1508,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687b1919e19b3"
+    },
+    {
+        "name": "pulogedang",
+        "host": "rmtsg2.perwiramedia.com:7044",
+        "user": "admin",
+        "pass": "memet",
+        "port": 2219,
+        "public_forward": "rmtsg2.perwiramedia.com:7044",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687beda55f8af"
+    },
+    {
+        "name": "mojo",
+        "host": "103.195.65.223",
+        "user": "azza",
+        "pass": "jamshod92",
+        "port": 1509,
+        "public_forward": "103.195.65.223",
+        "nat_fixed_port": 4001,
+        "local_port": 80,
+        "id": "r687f7c83ec7e0"
+    }
+]
